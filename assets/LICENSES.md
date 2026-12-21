@@ -30,3 +30,9 @@ textures from before v0.5 — all replaced by the documented sets above.
 
 Tree meshes, tree impostors, grass placement, sky, clouds, stars, fog, street-light pools, car paint and post-processing are
 generated in code (no image assets). Map data (c) OpenStreetMap contributors, ODbL. Neighborhood boundaries: City of Detroit Open Data.
+
+v0.5.8 vehicles: every car body, wheel, bumper, grille, mirror, light lens, plate and nameplate is original procedural geometry
+generated in engine/src/cars.h at load time; no third-party car models are used, so no CC0 model attribution is needed.
+Makes and models (Kessler, Arden, Marlow, Hollis, Rook, Bellmore, Dorsey) are fictional; nameplates are drawn with raylib's
+built-in default font (zlib licence, part of raylib). Car-brand words in OSM dealership names are replaced with the fictional makes.
+v0.5.7 world: data6 tiles are derived from OpenStreetMap (ODbL) and City of Detroit Open Data, re-packed as CDT5.
